@@ -1,0 +1,28 @@
+<dialog id="photo-info" class="photo-dialog" aria-labelledby="photo-info-title">
+  <div class="photo-dialog-head"><h2 id="photo-info-title">照片信息与快门次数</h2><form method="dialog"><button type="submit">返回</button></form></div>
+  <p class="photo-help">选择相机直出的原始照片。可读取 JPEG、HEIC、TIFF 及常见相机 RAW 中保留的元数据。</p>
+  <div class="photo-actions">
+    <button class="primary" id="choose-photo-info" type="button">选择照片</button>
+    <input id="photo-info-file" aria-label="照片信息文件" type="file" accept="image/*,.arw,.arq,.sr2,.srf,.dng,.nef,.nrw,.cr2,.cr3,.crw,.raf,.orf,.rw2,.rwl,.pef,.srw,.raw,.3fr,.fff,.iiq,.mos,.erf,.mef,.x3f,.dcr,.kdc,.mrw,.hif,.heic,.heif" hidden>
+    <span class="photo-filename" id="photo-info-name"></span>
+  </div>
+  <p class="photo-help" id="photo-info-status" role="status"></p>
+  <div id="photo-info-results" class="photo-info-results"></div>
+</dialog>
+<dialog id="pixel-check" class="photo-dialog" aria-labelledby="pixel-check-title">
+  <div class="photo-dialog-head"><h2 id="pixel-check-title">相机坏点检测</h2><form method="dialog"><button type="submit">返回</button></form></div>
+  <div class="pixel-modes" role="group" aria-label="检测方式">
+    <label><input type="radio" name="pixel-mode" value="dark" checked> 暗场 · 找亮点</label>
+    <label><input type="radio" name="pixel-mode" value="bright"> 亮场 · 找暗点</label>
+  </div>
+  <p class="photo-help" id="pixel-guide"></p>
+  <p class="photo-help">选 1–5 张同一相机、同方向、同尺寸的全尺寸 JPEG 或 PNG。多张只报告在每一张相同坐标复现的异常。候选点需复拍确认，相机的坏点映射、降噪和 JPEG 压缩可能影响结果。</p>
+  <div class="photo-actions">
+    <button class="primary" id="choose-pixel-files" type="button">选择测试照片</button>
+    <input id="pixel-files" aria-label="坏点检测文件" type="file" accept="image/jpeg,image/png,.jpeg,.jpg,.png" multiple hidden>
+    <span class="photo-filename" id="pixel-file-summary"></span>
+  </div>
+  <p class="photo-help" id="pixel-status" role="status"></p>
+  <progress id="pixel-progress" max="1" value="0" aria-label="坏点检测进度" hidden></progress>
+  <section id="pixel-results" hidden></section>
+</dialog>

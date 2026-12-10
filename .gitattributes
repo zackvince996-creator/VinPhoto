@@ -1,0 +1,7 @@
+* text=auto eol=lf
+/web/index.html -text
+/web/photo-tools/** -text
+/android/*.js -text
+/third-party/exiftool/** -text whitespace=-blank-at-eol
+*.ico binary
+*.png binary

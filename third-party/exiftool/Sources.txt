@@ -1,0 +1,7 @@
+ExifTool by Phil Harvey is available under the same terms as Perl.
+https://github.com/exiftool/exiftool/tree/6585aa948d4b757314e915ab942a3735130536da
+ExifTool WASM by colorhythm is licensed under Apache-2.0.
+https://github.com/colorhythm/exiftool-wasm/tree/19f13f80aeea97822756a1cbbc952b0709e6632d
+Perl 5.42.0: https://github.com/Perl/perl5/tree/v5.42.0
+ZeroPerl (MIT): https://github.com/colorhythm/zeroperl/tree/3ade6d9a77ce56c5937b8b5a59cfa47cf2f2069c
+ZeroPerl TypeScript wrapper (Apache-2.0): https://github.com/6over3/zeroperl-ts
