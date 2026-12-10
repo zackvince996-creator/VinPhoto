@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="44" viewBox="0 0 210 44">
+  <title>下载 Android APK</title>
+  <rect width="210" height="44" rx="8" fill="#146544"/>
+  <path d="M21 12v13m-5-5 5 5 5-5M14 27v4h14v-4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="117" y="23" fill="#fff" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="15" font-weight="600">下载 Android APK</text>
+</svg>
