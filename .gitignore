@@ -1,6 +1,14 @@
 /build/
 /dist/
 /legacy-modules/
+/modules/**/node_modules/
+/modules/**/.grok/
+/modules/**/.vercel/
+/modules/**/.output/
+/modules/**/dist/
+/modules/**/data/
+*.wasm
+/modules/vintrail/src/lib/vin/rawdec/libraw.js
 /local.properties
 __pycache__/
 *.pyc

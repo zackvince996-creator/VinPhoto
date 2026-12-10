@@ -1,6 +1,6 @@
 # 构建 VinPhoto 1.3.0
 
-需要 Python 3.11 或更新版本。以下命令从仓库根目录执行。把三个匹配的独立离线模块放在同一目录，命名为 `denoise.html`、`trail.html` 和 `hdr.html`。模块需提供 VinPhoto 主界面使用的导入和任务接口。当前源码快照需要另行取得这些文件。
+需要 Python 3.11 或更新版本。以下命令从仓库根目录执行。把三个匹配的离线模块放在同一目录，命名为 `denoise.html`、`trail.html` 和 `hdr.html`。模块需提供 VinPhoto 主界面使用的导入和任务接口。[原始工程](../modules/README.md)可以独立构建。复现 1.3.0 集成版时，以下命令仍需要额外提供当时生成的离线 HTML。
 
 网页构建从 npm 获取固定版本的 ExifTool WASM，并按公布的 SHA-256 校验 JavaScript 和 WASM 文件。可以用 `--exiftool-package`（PowerShell 中为 `-ExifToolPackage`）指定已经下载的同一个 npm 压缩包。
 

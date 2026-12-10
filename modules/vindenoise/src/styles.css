@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0e0e0c;
+  --color-surface: #171714;
+  --color-surface-2: #221f1a;
+  --color-fg: #f4f0e6;
+  --color-muted: #9c968a;
+  --color-primary: #e0a15a;
+  --color-primary-fg: #1a1208;
+  --color-danger: #d4654a;
+  --color-ok: #8aaa72;
+  --color-border: #322e27;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  input[type="range"] {
+    accent-color: var(--color-primary);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-bar {
+    transition: none;
+  }
+}
