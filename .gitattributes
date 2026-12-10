@@ -3,6 +3,7 @@
 /web/photo-tools/** -text
 /android/*.js -text
 /third-party/exiftool/** -text whitespace=-blank-at-eol
+/third-party/redistribution/** -text whitespace=-blank-at-eol,-blank-at-eof
 /modules/** -text whitespace=-blank-at-eol,-blank-at-eof
 *.ico binary
 *.png binary

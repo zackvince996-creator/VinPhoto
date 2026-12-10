@@ -1,10 +1,17 @@
-# 构建 VinPhoto 1.3.0
+# 构建 VinPhoto 1.3.1
 
-需要 Python 3.11 或更新版本。以下命令从仓库根目录执行。把三个匹配的离线模块放在同一目录，命名为 `denoise.html`、`trail.html` 和 `hdr.html`。模块需提供 VinPhoto 主界面使用的导入和任务接口。[原始工程](../modules/README.md)可以独立构建。复现 1.3.0 集成版时，以下命令仍需要额外提供当时生成的离线 HTML。
+需要 Python 3.11 或更新版本。以下命令从仓库根目录执行。下载相应版本 Release 的 `offline-modules.zip` 并解压。该目录中的 `denoise.html`、`trail.html` 和 `hdr.html` 提供 VinPhoto 主界面使用的导入和任务接口。[原始工程](../modules/README.md)也可以独立构建。
 
 网页构建从 npm 获取固定版本的 ExifTool WASM，并按公布的 SHA-256 校验 JavaScript 和 WASM 文件。可以用 `--exiftool-package`（PowerShell 中为 `-ExifToolPackage`）指定已经下载的同一个 npm 压缩包。
 
 `integration/` 保存 VinPhoto 对早期独立工具的接入代码，包括任务接口、HDR 调整、RAW 兼容补丁和配色。它记录了当时对网页构建产物的变更，提供匹配的离线模块后，下面的构建脚本直接使用这些模块。
+
+若从 1.3.0 的旧离线模块重建 RAW 补丁，使用 [FlashRaw 0.7.0 的 npm 压缩包](https://registry.npmjs.org/flashraw/-/flashraw-0.7.0.tgz) 和 esbuild：
+
+```sh
+python scripts/build_flashraw_worker.py flashraw-0.7.0.tgz build/flashraw-worker.js
+python scripts/replace_legacy_raw.py /path/to/legacy-modules build/flashraw-worker.js build/release-modules
+```
 
 ## 浏览器
 

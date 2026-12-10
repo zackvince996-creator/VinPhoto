@@ -1,6 +1,6 @@
 # VinPhoto
 
-VinPhoto 是一款面向 Windows 和 Android 的本地照片处理工具。1.3.0 集成多帧降噪、星轨叠加、HDR、索尼连拍分组、照片元数据和相机坏点检测。
+VinPhoto 是一款面向 Windows 和 Android 的本地照片处理工具，集成多帧降噪、星轨叠加、HDR、索尼连拍分组、照片元数据和相机坏点检测。安装包见 [GitHub Releases](https://github.com/zackvince996-creator/VinPhoto/releases)。
 
 - **照片信息**可以显示相机原片中的拍摄参数、署名、版权和嵌入的签名资料。快门次数取决于相机是否写入可识别字段。签名信息仅供查看。
 - **相机坏点检测**可比对 1–5 张同尺寸 JPEG 或 PNG，在预览中定位重复出现的异常像素。建议复拍确认。

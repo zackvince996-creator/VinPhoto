@@ -42,6 +42,9 @@ def build_web(output, modules, exiftool_package=None, android=False):
     if android:
         template = inject_script(template, bridge + "\n" + startup)
     (output / "index.html").write_bytes(template.encode("utf-8"))
+    notices = ROOT / "third-party" / "redistribution"
+    if notices.is_dir():
+        shutil.copytree(notices, output / "third-party", dirs_exist_ok=True)
 
     web_tools = output / "photo-tools"
     web_tools.mkdir(exist_ok=True)

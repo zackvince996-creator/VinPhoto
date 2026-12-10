@@ -13,8 +13,8 @@ using Microsoft.Web.WebView2.WinForms;
 [assembly:System.Reflection.AssemblyTitle("VinPhoto")]
 [assembly:System.Reflection.AssemblyProduct("VinPhoto")]
 [assembly:System.Reflection.AssemblyCompany("VinPhoto")]
-[assembly:System.Reflection.AssemblyVersion("1.3.0.0")]
-[assembly:System.Reflection.AssemblyFileVersion("1.3.0.0")]
+[assembly:System.Reflection.AssemblyVersion("1.3.1.0")]
+[assembly:System.Reflection.AssemblyFileVersion("1.3.1.0")]
 
 class VinPhotoWindow : Form {
     readonly WebView2 view=new WebView2();

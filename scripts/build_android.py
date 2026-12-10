@@ -77,7 +77,7 @@ if __name__ == "__main__":
     if args.keystore and (not args.key_alias or not os.environ.get("VINPHOTO_KEYSTORE_PASSWORD")):
         parser.error("Signing requires --key-alias and VINPHOTO_KEYSTORE_PASSWORD")
     if args.output is None:
-        filename = "VinPhoto-1.3.0-Android.apk" if args.keystore else "VinPhoto-1.3.0-Android-unsigned.apk"
+        filename = "VinPhoto-1.3.1-Android.apk" if args.keystore else "VinPhoto-1.3.1-Android-unsigned.apk"
         args.output = ROOT / "build" / filename
     with tempfile.TemporaryDirectory(prefix="vinphoto-android-") as workspace:
         build(args, Path(workspace))
