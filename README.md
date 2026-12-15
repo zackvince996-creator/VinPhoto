@@ -1,7 +1,7 @@
 # VinPhoto
 
 [![下载 Windows 64 位安装包](assets/download-windows.svg)](https://github.com/zackvince996-creator/VinPhoto/releases/download/v1.3.1/VinPhoto-Setup-1.3.1-x64.exe)
-[![下载 Android APK](assets/download-android.svg)](https://github.com/zackvince996-creator/VinPhoto/releases/download/v1.3.1/VinPhoto-1.3.1-Android.apk)
+[![下载 Android 1.4.0 APK](assets/download-android.svg)](https://github.com/zackvince996-creator/VinPhoto/releases/download/v1.4.0/VinPhoto-1.4.0-Android.apk)
 
 VinPhoto 是一款面向 Windows 和 Android 的本地摄影工具。它可以把一组连拍合成更干净的夜景、把多张星空照片叠成星轨，也可以融合不同曝光的照片，保留高光和阴影细节。照片在设备本地处理，成片可从任务中另存。
 
